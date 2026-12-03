@@ -1,5 +1,7 @@
 # 大肥鱼 · Q 版鲸鱼女仆 3D 模型
 
+**[▶ 30 秒演示](demo/whale-maid-turntable-demo.mp4)** — 真渲染：Blender 5.3 无头模式（`-b`）打开 `whale_maid.blend`，逐帧把 `WhaleMaid` 空物体转 360°，360 帧 / 12 fps / EEVEE 20 采样 / 600×976 透明底出图，再拼成 30 秒转台。不是拿 `renders/` 里的图做轮播；只有相机为了不转出框退了 1.38 倍，场景灯光和材质没动。
+
 参考图里我选了 **05 CHIBI BLUE MAID**：Q 版比例最适合做成 3D 手办，鲸尾、鳍耳、蓝渐变长发这三个记忆点也最鲜明。
 
 ![四视图](renders/sheet_turnaround.png)
